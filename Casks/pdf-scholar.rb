@@ -1,9 +1,9 @@
 cask "pdf-scholar" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.95.0"
-  sha256 arm:   "ee7fab06ba25d24bcb044e179552f39579d3a75db08375e13ad040b1a8b0159d",
-         intel: "f78a89c2563ba078dc366c4ec7592fcf7aef5bd98cb6f83442069c9b58c25527"
+  version "0.95.1"
+  sha256 arm:   "b2f62de7f4701104bc45c58961b35e602745815329a66d3f93b66c047f2f276f",
+         intel: "72c471178b8cb834bb855eeda7da72c10b82c80ca2c95d58519de7beeda13240"
 
   url "https://github.com/emilmsh/pdf-scholar/releases/download/v#{version}/PDF-Scholar-#{version}-#{arch}.dmg"
   name "PDF Scholar"
